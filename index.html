@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f3">
+  <title>A Birthday Surprise For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <div class="balloon balloon-one" aria-hidden="true"></div>
+  <div class="balloon balloon-two" aria-hidden="true"></div>
+  <div class="balloon balloon-three" aria-hidden="true"></div>
+  <div class="balloon balloon-four" aria-hidden="true"></div>
+  <div class="balloon balloon-five" aria-hidden="true"></div>
+  <div class="balloon balloon-six" aria-hidden="true"></div>
+  <div class="balloon balloon-seven" aria-hidden="true"></div>
+  <div class="balloon balloon-eight" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#">a little surprise <span>♥</span></a>
+    <span class="header-note">MADE WITH LOVE</span>
+  </header>
+
+  <main>
+    <section class="hero page-screen active" id="home">
+      <div class="hero-sparkle sparkle-a">✦</div><div class="hero-sparkle sparkle-b">✧</div>
+      <div class="hero-flower flower-left" aria-hidden="true"></div>
+      <div class="hero-flower flower-left-small" aria-hidden="true"></div>
+      <div class="hero-flower flower-right" aria-hidden="true"></div>
+      <div class="hero-flower flower-right-small" aria-hidden="true"></div>
+      <div class="hero-flower flower-bottom" aria-hidden="true"></div>
+      <p class="eyebrow">Baby koooo???</p>
+      <h1>Happy 20th Birthday,<br><span>Baby kooo!</span></h1>
+      <p class="hero-text">Hi, Baby! I made something for you, like, super random, pero I made it myself, so please act surprised, okay? Are you ready?"
+<br class="desktop"></p>
+      <button class="page-button first-page-button" data-next="letter">OPEN YOUR SURPRISE <span>♥</span></button>
+      <div class="hero-heart">♥</div>
+    </section>
+
+    <section class="letter-section page-screen" id="letter">
+      <div class="section-label"><span>01</span> A MESSAGE FROM MY HEART</div>
+      <h2>You've got <em>mail!</em></h2>
+      <p class="section-intro">A little letter, sealed with all my love.</p>
+      <button class="envelope-button" id="envelopeButton" aria-label="Open your birthday letter">
+        <span class="envelope-hint">CLICK TO OPEN</span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-paper"><span class="paper-heart">♥</span><span class="paper-lines"></span></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♥</span>
+        </span>
+      </button>
+      <p class="tap-note" id="tapNote">Tap the envelope to open your message ♡</p>
+      <button class="page-button" data-next="bouquet">NEXT: Birthday Cake <span>→</span></button>
+    </section>
+
+    <section class="bouquet-section page-screen" id="bouquet">
+      <div class="section-label"><span>02</span> hehehe baby yade po</div>
+      <h2>A birthday cake, <em>made for you.</em></h2>
+      <p class="section-intro">Lupig ini it goldilocks hihihihi</p>
+      <div class="bouquet-wrap">
+        <div class="bouquet-glow"></div>
+        <svg class="bouquet birthday-cake" viewBox="0 0 520 500" role="img" aria-label="Luxurious pink and gold tiered birthday cake with 20th Birthday written on it">
+          <defs>
+            <linearGradient id="cakePink" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff0f2"/><stop offset=".48" stop-color="#f7a7ba"/><stop offset="1" stop-color="#d94c70"/></linearGradient>
+            <linearGradient id="cakeDark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8c5d0"/><stop offset="1" stop-color="#b92b54"/></linearGradient>
+            <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9d6a2d"/><stop offset=".45" stop-color="#ffe8a0"/><stop offset="1" stop-color="#bd8437"/></linearGradient>
+            <filter id="cakeShadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="13" stdDeviation="10" flood-color="#7e203c" flood-opacity=".22"/></filter>
+          </defs>
+          <ellipse cx="260" cy="443" rx="175" ry="19" fill="#d95b78" opacity=".15"/>
+          <g filter="url(#cakeShadow)">
+            <!-- bottom tier -->
+            <path d="M95 326 Q95 309 115 309 H405 Q425 309 425 326 V400 Q425 420 405 420 H115 Q95 420 95 400Z" fill="url(#cakePink)" stroke="#c43c61" stroke-width="3"/>
+            <ellipse cx="260" cy="326" rx="165" ry="27" fill="#fff0f2" stroke="#d85a79" stroke-width="3"/>
+            <path d="M97 350 Q130 367 165 350 T235 350 T305 350 T375 350 T423 350" fill="none" stroke="#fff8f7" stroke-width="8" stroke-linecap="round"/>
+            <path d="M97 397 Q260 414 423 397" fill="none" stroke="url(#goldTrim)" stroke-width="7"/>
+            <!-- middle tier -->
+            <path d="M137 228 Q137 211 155 211 H365 Q383 211 383 228 V311 Q383 329 365 329 H155 Q137 329 137 311Z" fill="url(#cakeDark)" stroke="#bd355a" stroke-width="3"/>
+            <ellipse cx="260" cy="228" rx="123" ry="22" fill="#fff0f2" stroke="#d85a79" stroke-width="3"/>
+            <path d="M140 251 Q170 266 200 251 T260 251 T320 251 T380 251" fill="none" stroke="#fff8f7" stroke-width="7" stroke-linecap="round"/>
+            <path d="M140 309 Q260 322 380 309" fill="none" stroke="url(#goldTrim)" stroke-width="6"/>
+            <!-- top tier -->
+            <path d="M177 151 Q177 136 193 136 H327 Q343 136 343 151 V214 Q343 230 327 230 H193 Q177 230 177 214Z" fill="url(#cakePink)" stroke="#c43c61" stroke-width="3"/>
+            <ellipse cx="260" cy="151" rx="83" ry="17" fill="#fff3f4" stroke="#d85a79" stroke-width="3"/>
+            <path d="M180 172 Q205 184 230 172 T280 172 T340 172" fill="none" stroke="#fff8f7" stroke-width="6" stroke-linecap="round"/>
+            <path d="M181 211 Q260 222 339 211" fill="none" stroke="url(#goldTrim)" stroke-width="5"/>
+            <!-- decorative pearls and plaque -->
+            <g fill="#ffe9a8" stroke="#c28a3c" stroke-width="1">
+              <circle cx="120" cy="380" r="6"/><circle cx="155" cy="390" r="6"/><circle cx="365" cy="390" r="6"/><circle cx="400" cy="380" r="6"/>
+              <circle cx="170" cy="286" r="5"/><circle cx="350" cy="286" r="5"/>
+              <circle cx="205" cy="196" r="4"/><circle cx="315" cy="196" r="4"/>
+            </g>
+            <rect x="173" y="265" width="174" height="39" rx="12" fill="#fff7f2" stroke="url(#goldTrim)" stroke-width="4"/>
+            <text x="260" y="281" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#9b2448">20th</text>
+            <text x="260" y="296" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" letter-spacing="1" fill="#9b2448">BIRTHDAY</text>
+            <!-- candles -->
+            <g>
+              <rect x="220" y="89" width="12" height="51" rx="5" fill="#fff7ed" stroke="#d7a34e" stroke-width="2"/>
+              <rect x="254" y="75" width="12" height="65" rx="5" fill="#fff7ed" stroke="#d7a34e" stroke-width="2"/>
+              <rect x="288" y="89" width="12" height="51" rx="5" fill="#fff7ed" stroke="#d7a34e" stroke-width="2"/>
+              <path d="M226 80 C211 62 231 50 226 37 C245 52 240 68 226 80Z" fill="#ffb347" class="cake-flame"/>
+              <path d="M260 66 C245 48 266 34 260 20 C280 37 274 53 260 66Z" fill="#ffb347" class="cake-flame"/>
+              <path d="M294 80 C279 62 299 50 294 37 C313 52 308 68 294 80Z" fill="#ffb347" class="cake-flame"/>
+            </g>
+            <!-- small piped frosting details -->
+            <g fill="#fff8f5" stroke="#e99bad" stroke-width="2">
+              <circle cx="198" cy="151" r="8"/><circle cx="220" cy="144" r="8"/><circle cx="242" cy="140" r="8"/>
+              <circle cx="264" cy="140" r="8"/><circle cx="286" cy="144" r="8"/><circle cx="308" cy="151" r="8"/>
+            </g>
+          </g>
+          <g fill="#d84b6d" opacity=".85">
+            <path d="M70 220 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5Z"/>
+            <path d="M440 245 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z"/>
+            <path d="M105 125 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z"/>
+          </g>
+        </svg>
+        <span class="bouquet-sparkle bs1">✦</span><span class="bouquet-sparkle bs2">♡</span><span class="bouquet-sparkle bs3">✧</span>
+      </div>
+      <p class="bouquet-caption">Make a wish, pero make it realistic, ha? <br>I'm not a genie, I'm just your boyfriend with a tight budget.</p>
+      <button class="page-button" data-next="memories">NEXT: OUR MEMORIES <span>→</span></button>
+    </section>
+
+    <section class="gallery-section page-screen" id="memories">
+      <div class="section-label"><span>03</span> OUR LITTLE PHOTO ALBUM</div>
+      <h2>Ten moments, <em>endless love.</em></h2>
+      <p class="section-intro">A few memories I wish I could keep in my pocket forever.</p>
+      <div class="photo-grid">
+        <button class="photo-card" data-photo="1"><img src="images/1.jpg" alt="Memory 1"><span>01 · Proof na we were cute even before you turned 20.</span></button>
+        <button class="photo-card" data-photo="2"><img src="images/2.jpg" alt="Memory 2"><span>02 · pinirit manla ngani ak kay nacrush ka haak</span></button>
+        <button class="photo-card" data-photo="3"><img src="images/3.jpg" alt="Memory 3"><span>03 · hehehe baby naalala nim wara taikaw padisi hehehe
+
+</span></button>
+        <button class="photo-card" data-photo="4"><img src="images/4.jpg" alt="Memory 4"><span>04 · cute cute tak padis</span></button>
+        <button class="photo-card" data-photo="5"><img src="images/5.jpg" alt="Memory 5"><span>05 · dire nala ak hin aringasa</span></button>
+        <button class="photo-card" data-photo="6"><img src="images/6.jpg" alt="Memory 6"><span>06 · timagan taikaw flower didi hehehe</span></button>
+        <button class="photo-card" data-photo="7"><img src="images/7.jpg" alt="Memory 7"><span>07 · dire talaga matatapos hihi</span></button>
+        <button class="photo-card" data-photo="8"><img src="images/8.jpg" alt="Memory 8"><span>08 · naalala ko wara kupa masyado kiray, pero mahal la gihap ak nim</span></button>
+        <button class="photo-card" data-photo="9"><img src="images/9.jpg" alt="Memory 9"><span>09 · You look so pretty here, and I look like I'm trying my best.
+</span></button>
+        <button class="photo-card" data-photo="10"><img src="images/10.jpg" alt="Memory 10"><span>10 · more to come ♡</span></button>
+      </div>
+      <p class="gallery-note">TAP A PHOTO TO HEAR OUR SONG ♡</p>
+      <button class="page-button" data-next="final">ONE LAST SURPRISE <span>→</span></button>
+    </section>
+
+    <section class="closing page-screen" id="final">
+      <div class="closing-hearts">♥　✦　♥</div>
+      <p class="eyebrow">Last na nga page hihi</p>
+      <h2>
+You're 20 na, so officially, you can't say 'I'm still a baby' anymore.<br><em>Pero don't worry, you'll always be my baby. Also, I checked, and you're still the cutest person I know. Happy birthday, Baby!</em></h2>
+      <p>I am always cheering for you.</p>
+      <button class="page-button final-page-button" data-next="home">START AGAIN <span>↻</span></button>
+    </section>
+  </main>
+
+  
+
+  <div class="music-player">
+    <span class="music-disc">♫</span>
+    <span class="music-label"><strong>Our special song</strong><small id="musicStatus">Waiting for your first click</small></span>
+    <button id="musicToggle" aria-label="Play or pause music">▶</button>
+  </div>
+
+  <div class="letter-modal" id="letterModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <article class="letter-content">
+      <button class="modal-close" id="modalClose" aria-label="Close letter">×</button>
+      <div class="letter-topline">A LETTER SEALED WITH LOVE ♥</div>
+      <div class="letter-heart">♥</div>
+      <p class="letter-dear">To my dearest love,</p>
+      <h2>Happy 20th Birthday, baby Camille</h2>
+      <div class="message-text">
+        <p>Congrats! You're officially 20 na, so you're not a teenager anymore. You can't blame the teen mood swings, kasi it's just your personality na. Joke lang, please don't hit me.
+</p>
+         <p>Welcome to your 20s! This is the part where your back hurts for no reason, and you're like, 'I'm so tired,' before 9 PM. You'll also say, 'I need to save money,' tapos you'll buy milk tea anyway. That's, like, the proper way to adult.
+</p>
+         <p>Jokes aside, thank you for being in my life. You deal with my bad jokes, my terrible timing, and my hunger at the worst moments, pero you still choose me. That makes you either super patient or super brave, and I love you for both.
+</p>
+        <p>I hope your 20s are kind to you. If they're not, I'll fight them. Well, I'll at least stand behind you and cheer. I hope this year gives you good health, good food, lots of laughter, and zero stress. If you're tired, I'll bring snacks. If you're sad, I'll bring more snacks.
+</p>
+        <p>I don't have a big gift, pero I made this with all my heart, and a little bit of Google. I hope it made you smile.
+</p>
+        <p>I love you so much. Happy birthday, my baby camille!"</p>
+      </div>
+      <p class="letter-sign">With all my love, <span>♥</span><br><strong>baby hanhan</strong></p>
+      <div class="letter-bottomline">ALWAYS & FOREVER · ♥</div>
+    </article>
+  </div>
+
+  <div class="photo-modal" id="photoModal" aria-hidden="true">
+    <button class="photo-close" id="photoClose" aria-label="Close photo">×</button>
+    <button class="photo-prev" id="photoPrev" aria-label="Previous photo">‹</button>
+    <figure><img id="largePhoto" src="" alt="Our memory"><figcaption id="largeCaption"></figcaption></figure>
+    <button class="photo-next" id="photoNext" aria-label="Next photo">›</button>
+  </div>
+
+  <audio id="birthdaySong" src="music/happy biethday-song.mp3" preload="none" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>

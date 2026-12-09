@@ -1,0 +1,1 @@
+Put your ten photos here named photo1.jpg through photo10.jpg. Read README.txt for details.
